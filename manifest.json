@@ -1,0 +1,26 @@
+{
+  "name": "주식 매매 타이밍",
+  "short_name": "매매 타이밍",
+  "description": "국장·미장 12종 매매 타이밍 참고 대시보드 — 가격 안전장치, 매수·매도 4조건, 거시 방어 프레임, 공포탐욕 지수, 4관점 스코어카드",
+  "lang": "ko",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F6F7F9",
+  "theme_color": "#F6F7F9",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
