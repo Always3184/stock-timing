@@ -1058,7 +1058,7 @@
   // 부가: 상단/푸터/페이지 실시간 갱신
   // ---------------------------------------------------------------------
   function renderChrome() {
-    $('topMeta').textContent = '국장·미장 ' + SNAP.watchlist.length + '종 · 기준 ' + SNAP.meta.generated_at;
+    $('topMeta').textContent = '미장 ' + SNAP.watchlist.length + '종 · 기준 ' + SNAP.meta.generated_at;
     $('footStamp').textContent = '데이터 기준 ' + SNAP.meta.generated_at + ' · 출처 ' + SNAP.meta.source;
     $('foot').hidden = false;
     const live = $('liveNote');
